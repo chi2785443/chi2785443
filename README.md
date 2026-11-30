@@ -1,8 +1,8 @@
-<h1 align="center">Hey there 👋, I'm Chinedu!</h1>
+<h1 align="center">Hi, I'm Chinedu Aguwa 👋</h1>
 
 <p align="center">
-  🚀 Full-Stack & Mobile Engineer | 🧠 AI/ML Engineer | 🏗️ Structural Background<br/>
-  <em>Building the systems that turn knowledge into progress</em>
+  Software Engineer | Climate Data and AI | Civil Engineer (First Class)<br/>
+  <em>I build AI and software for construction, infrastructure and sustainability.</em>
 </p>
 
 <p align="center">
@@ -14,65 +14,64 @@
 
 ## 👨‍💻 About Me
 
-I'm **Chinedu Aguwa**, a full-stack and mobile developer working across web, native apps, and AI-driven systems. My background in structural and civil engineering shapes how I build software — for correctness, scale, and real-world constraints.
+- **Senior AI & Sustainability Platform Engineer** at **EDAT Climate Data and Analytics** (remote). I joined part-time in April 2025 and was promoted to Senior in April 2026.
+- **B.Eng. Civil Engineering**, Federal University of Technology Minna. First Class Honours, CGPA 4.79/5.0.
+- **Top 100 Africa Future Leaders**, Class of 2025.
+- Interested in AI for pavements, concrete and low-carbon construction.
 
-I'm also the founder of **CAKALE** (Center for Advanced Knowledge, Automation, Learning & Evolution) — a personal ecosystem of engineering, education, and AI products spanning construction intelligence, sustainability tools, and technical learning platforms. **BuildCore**, below, is CAKALE's flagship build.
+## 🌍 What I Work On at EDAT
 
-Currently:
-- 🏗️ Building **BuildCore** — a construction management platform (Next.js, Django, React Native, PostgreSQL) combining Bills of Quantities, material tracking, and embodied carbon accounting, part of the CAKALE ecosystem
-- 🌍 Growing **CAKALE** — building out sub-brands across construction (Build), education (Edu/Learn), applied AI (AI), and carbon accounting (Carbon)
+- Django backend for a carbon accounting platform covering Scope 1, 2 and 3 emissions
+- Emission factor pipeline for US EPA, UK DEFRA and IPCC data, recording the source behind every figure
+- Waste accounting on EPA WARM v16
+- AI forecasting and anomaly detection for energy, waste and emissions data
+- Celery pipelines for batch calculations and scheduled reports
 
-Shipped:
-- 📱 **ChapelMate** — a full production church management app (React Native, Node.js, Express, PostgreSQL), live on the App Store and Google Play
+## 🔬 Featured Projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [Pavement Distress Detector](https://github.com/chi2785443/pavement-distress-detector-flutter-app) | CNN trained on 30,000 pavement images. Detects cracks and potholes on the phone and maps them with GPS. | TensorFlow Lite, OpenCV, Flutter, FastAPI |
+| [Concrete Mix Ratio Predictor](https://github.com/chi2785443/concrete-mix-ratio-ml) | Random Forest trained on 712 real concrete mix records. R² = 0.91, cross-validated. | Python, scikit-learn, Pandas |
+| [DoE Concrete Mix Design App](https://github.com/chi2785443/doe-concrete-mix-design-app) | Mobile app for the DoE concrete mix design method, from my undergraduate thesis. | Flutter, Dart |
+| ChapelMate | Church management app, live on the App Store and Google Play. | React Native, Expo, Node.js, PostgreSQL |
 
-## 🚀 Skills & Technologies
+## 🏗️ Currently Building
 
-### Languages & Frameworks
+**Cakonstruct** estimates a building's whole-life embodied carbon (EN 15978) from its bill of quantities, using Environmental Product Declaration data.
+
+- **Built:** a rule-based recommender that suggests lower carbon materials of the same strength class and shows the cost of each tonne of carbon saved
+- **In progress:** a React Native field app for logging materials on site
+
+Cakonstruct is part of **CAKALE**, my home for engineering, education and AI products.
+
+## 🚀 Tech Stack
+
+![Python](https://img.shields.io/badge/-Python-306998?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=fff)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-306998?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Web & Mobile
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=fff)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logo=next.js)
-![Node.js](https://img.shields.io/badge/-Node.js-43853d?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-43853d?style=for-the-badge&logo=node.js&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=fff)
 ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-
-### AI/ML
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Databases & Infra
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🛠 What I'm Building
-
-- 🏗️ **BuildCore** — construction management SaaS with embodied carbon accounting and AI-driven material substitution
-- 🌍 **CAKALE** — my personal ecosystem: knowledge, automation, learning, and engineering products built to last
-
----
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge)
 
 ## ☎️ Let's Connect
 
-Open to freelance collaborations, research partnerships, and building products that matter.
+Open to research collaborations and engineering roles.
 
 📧 [chineduaguwaofficial@gmail.com](mailto:chineduaguwaofficial@gmail.com)  
-📱 +234 810 547 1046  
-🔗 [LinkedIn](https://www.linkedin.com/in/chinedu-aguwa)  
-💻 [GitHub](https://github.com/chi2785443)
-
----
+🔗 [LinkedIn](https://www.linkedin.com/in/chinedu-aguwa)
