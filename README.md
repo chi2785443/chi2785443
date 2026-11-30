@@ -14,7 +14,6 @@
 
 ## 👨‍💻 About Me
 
-- **Senior AI & Sustainability Platform Engineer** at **EDAT Climate Data and Analytics** (remote). I joined part-time in April 2025 and was promoted to Senior in April 2026.
 - **B.Eng. Civil Engineering**, Federal University of Technology Minna. First Class Honours, CGPA 4.79/5.0.
 - **Top 100 Africa Future Leaders**, Class of 2025.
 - Interested in AI for pavements, concrete and low-carbon construction.
@@ -34,7 +33,7 @@
 | [Pavement Distress Detector](https://github.com/chi2785443/pavement-distress-detector-flutter-app) | CNN trained on 30,000 pavement images. Detects cracks and potholes on the phone and maps them with GPS. | TensorFlow Lite, OpenCV, Flutter, FastAPI |
 | [Concrete Mix Ratio Predictor](https://github.com/chi2785443/concrete-mix-ratio-ml) | Random Forest trained on 712 real concrete mix records. R² = 0.91, cross-validated. | Python, scikit-learn, Pandas |
 | [DoE Concrete Mix Design App](https://github.com/chi2785443/doe-concrete-mix-design-app) | Mobile app for the DoE concrete mix design method, from my undergraduate thesis. | Flutter, Dart |
-| ChapelMate | Church management app, live on the App Store and Google Play. | React Native, Expo, Node.js, PostgreSQL |
+
 
 ## 🏗️ Currently Building
 
